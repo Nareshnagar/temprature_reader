@@ -21,4 +21,4 @@ jobs:
           aws-region: ap-south-1  # change to your region
 
       - name: Deploy to S3
-        run: aws s3 sync ./build s3://teachthis --delete
+        run: aws s3 sync ./ s3://teachthis --delete
